@@ -1,15 +1,8 @@
 import React, { useState } from 'react';
-import { 
-  View, 
-  Text, 
-  StyleSheet, 
-  ScrollView, 
-  TouchableOpacity, 
-  Alert,
-  Linking
-} from 'react-native';
+import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Alert, Linking} from 'react-native';
 import { colors, typography, spacing, borderRadius } from '../styles/globalStyles';
 import ContactForm from '../components/ContactForm';
+
 
 const ContactScreen = ({ navigation }) => {
   const [contactInfo] = useState({
@@ -21,10 +14,8 @@ const ContactScreen = ({ navigation }) => {
   });
 
   const handleFormSubmit = async (formData) => {
-    // Simulación de envío del formulario
     console.log('Datos del formulario:', formData);
     
-    // Aquí normalmente se enviaría a un servidor
     Alert.alert(
       '¡Mensaje enviado!',
       `Gracias ${formData.name} por contactarnos.\nTe responderemos a ${formData.email} pronto.`,
@@ -32,7 +23,6 @@ const ContactScreen = ({ navigation }) => {
         { 
           text: 'OK', 
           onPress: () => {
-            // Navegar de vuelta al inicio después de enviar
             navigation.navigate('Home');
           }
         }
