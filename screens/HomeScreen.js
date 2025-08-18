@@ -1,12 +1,5 @@
 import React, { useState } from 'react';
-import { 
-  View, 
-  Text, 
-  StyleSheet, 
-  ScrollView, 
-  TouchableOpacity, 
-  Alert 
-} from 'react-native';
+import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Alert } from 'react-native';
 import { colors, typography, spacing, borderRadius } from '../styles/globalStyles';
 import Greeting from '../components/Greeting';
 import Counter from '../components/Counter';
@@ -51,13 +44,11 @@ const HomeScreen = ({ navigation }) => {
       </View>
 
       <View style={styles.content}>
-        {/* Componente Greeting */}
         <Greeting 
           name="Desarrollador" 
           onGreetingPress={handleGreetingPress}
         />
 
-        {/* Estadísticas rápidas */}
         <View style={styles.statsContainer}>
           <View style={styles.statCard}>
             <Text style={styles.statNumber}>{greetingCount}</Text>
@@ -73,7 +64,6 @@ const HomeScreen = ({ navigation }) => {
           </View>
         </View>
 
-        {/* Componente Counter */}
         <Counter 
           initialValue={0}
           minValue={-5}
@@ -81,7 +71,6 @@ const HomeScreen = ({ navigation }) => {
           onValueChange={handleCounterChange}
         />
 
-        {/* Acciones rápidas */}
         <View style={styles.quickActionsContainer}>
           <Text style={styles.sectionTitle}>Acciones Rápidas</Text>
           <View style={styles.quickActionsGrid}>
@@ -112,7 +101,6 @@ const HomeScreen = ({ navigation }) => {
           </View>
         </View>
 
-        {/* Información del proyecto */}
         <View style={styles.projectInfo}>
           <Text style={styles.sectionTitle}>Sobre el Proyecto</Text>
           <View style={styles.infoCard}>
