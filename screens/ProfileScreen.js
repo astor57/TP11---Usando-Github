@@ -1,13 +1,5 @@
 import React, { useState } from 'react';
-import { 
-  View, 
-  Text, 
-  StyleSheet, 
-  ScrollView, 
-  TouchableOpacity, 
-  Alert,
-  Switch
-} from 'react-native';
+import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Alert, Switch} from 'react-native';
 import { colors, typography, spacing, borderRadius } from '../styles/globalStyles';
 import ProfileCard from '../components/ProfileCard';
 
@@ -97,7 +89,6 @@ const ProfileScreen = ({ navigation }) => {
       </View>
 
       <View style={styles.content}>
-        {/* Perfil principal */}
         <View style={styles.mainProfileSection}>
           <Text style={styles.sectionTitle}>Mi Perfil</Text>
           <ProfileCard
@@ -109,7 +100,6 @@ const ProfileScreen = ({ navigation }) => {
           />
         </View>
 
-        {/* Configuraciones */}
         <View style={styles.settingsSection}>
           <Text style={styles.sectionTitle}>Configuraciones</Text>
           <View style={styles.settingsCard}>
@@ -152,7 +142,6 @@ const ProfileScreen = ({ navigation }) => {
           </View>
         </View>
 
-        {/* Equipo de desarrollo */}
         <View style={styles.teamSection}>
           <Text style={styles.sectionTitle}>Equipo de Desarrollo</Text>
           {userProfiles.map((profile) => (
@@ -167,7 +156,6 @@ const ProfileScreen = ({ navigation }) => {
           ))}
         </View>
 
-        {/* Estadísticas del proyecto */}
         <View style={styles.statsSection}>
           <Text style={styles.sectionTitle}>Estadísticas del Proyecto</Text>
           <View style={styles.statsGrid}>
@@ -190,7 +178,6 @@ const ProfileScreen = ({ navigation }) => {
           </View>
         </View>
 
-        {/* Acciones rápidas */}
         <View style={styles.actionsSection}>
           <Text style={styles.sectionTitle}>Acciones</Text>
           <View style={styles.actionButtons}>
