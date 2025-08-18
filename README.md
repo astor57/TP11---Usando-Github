@@ -20,21 +20,21 @@
 
 ## 🔍 Code Reviews realizados
 
-- **Astor** revisó el PR de **B** en la rama `feature/perfil`
-- **André** revisó el PR de **C** en la rama `feature/formulario`
-- **Thiago** revisó el PR de **A** en la rama `feature/home`
+- **Astor** revisó el PR de André en la rama `feature/perfil`
+- **André** revisó el PR de Thiago en la rama `feature/formulario`
+- **Thiago** revisó el PR de Astor en la rama `feature/home`
 
 Cada integrante realizó al menos una revisión de código a otro miembro del equipo.
 
 ## 💭 Reflexiones
 
-### Participante A
+### Astor
 "Me gustó trabajar con navegación y configurar la estructura base del proyecto. Me costó entender los conflictos de merge al principio, pero con la práctica se volvió más claro. El trabajo en equipo fue muy enriquecedor."
 
-### Participante B
+### André
 "Aprendí a crear componentes reutilizables y a manejar el estado con React Hooks. Me resultó muy útil el trabajo en equipo y las revisiones de código. La comunicación constante fue clave para el éxito del proyecto."
 
-### Participante C
+### Thiago
 "Desarrollar la lógica de formularios y estilos globales me ayudó a entender mejor React Native. Los code reviews me permitieron mejorar mi código y aprender de mis compañeros. El flujo de trabajo con Git fue muy educativo."
 
 ## 🛠 Tecnologías Utilizadas
